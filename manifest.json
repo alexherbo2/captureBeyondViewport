@@ -1,0 +1,17 @@
+{
+  "name": "captureBeyondViewport",
+  "version": "0.1.0",
+  "description": "Save page as PNG.",
+  "manifest_version": 3,
+  "background": {
+    "type": "module",
+    "service_worker": "service_worker.js"
+  },
+  "permissions": [
+    "debugger",
+    "downloads"
+  ],
+  "action": {
+    "default_title": "Save page as PNG."
+  }
+}
